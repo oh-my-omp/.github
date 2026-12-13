@@ -28,7 +28,6 @@ Each plugin README lists its prerequisites (Tern, Bun, Mutagen).
 | [omp-todo-more](https://github.com/oh-my-omp/omp-todo-more) | Rich Todo that replaces the native one: goal, phases, per-item explanation and time budget, continuation reminders, commit-on-done and a Tern editor |
 | [omp-actual-terminal](https://github.com/oh-my-omp/omp-actual-terminal) | Takes over `bash` (`pty: true`) to run long-lived terminals registered as native omp jobs (`write_stdin`, `monitor`, …) for REPLs, TUIs, `ssh` and dev servers, with screen previews in Tern's tray and jobs sheet and a Console opened from the jobs sheet for human takeover |
 | [omp-playbooks](https://github.com/oh-my-omp/omp-playbooks) | Playbooks: design, execution prompts and orchestration in one YAML document that people and agents co-edit as cards in a Tern pane, with Runs and frozen subagent Launches |
-| [omp-dispatch](https://github.com/oh-my-omp/omp-dispatch) | Delivers a GitHub issue graph through durable tickets, one-shot Owner sessions and independent gates, launched from a link in the issue |
 | [omp-remote-build](https://github.com/oh-my-omp/omp-remote-build) | Per-worktree Mutagen replica on a remote Docker host with a Komodo-managed build/test container and container PTY tools |
 | [omp-thinking-translator](https://github.com/oh-my-omp/omp-thinking-translator) | Translates visible assistant thinking blocks for display only, streaming per line through a fallback chain of models |
 

@@ -28,7 +28,6 @@ omp install https://github.com/oh-my-omp/omp-todo-more
 | [omp-todo-more](https://github.com/oh-my-omp/omp-todo-more) | 替换原生 Todo：目标、阶段、逐项说明与时间预算、续做提醒、完成即提交和 Tern 编辑器 |
 | [omp-actual-terminal](https://github.com/oh-my-omp/omp-actual-terminal) | 接管 `bash` 的 `pty: true`，将长驻终端登记为 omp 原生 job，由模型通过 `write_stdin`、`monitor` 等驱动（用于 REPL、TUI、`ssh` 和开发服务器），并在 Tern 的 tray 与 jobs 页显示屏幕预览，可从 jobs 页打开 Console 人工接管输入 |
 | [omp-playbooks](https://github.com/oh-my-omp/omp-playbooks) | Playbook：把设计、执行 prompt 和编排放进一份 YAML 文档，人和代理在 Tern 面板里以卡片共同编辑，支持 Run 和冻结的子代理 Launch |
-| [omp-dispatch](https://github.com/oh-my-omp/omp-dispatch) | 通过持久票据、一次性 Owner 会话和独立门禁交付 GitHub issue 图，从 issue 里的链接启动 |
 | [omp-remote-build](https://github.com/oh-my-omp/omp-remote-build) | 每个工作树在远程 Docker 主机上维护一份 Mutagen 副本，配一个由 Komodo 管理的构建/测试容器和容器 PTY 工具 |
 | [omp-thinking-translator](https://github.com/oh-my-omp/omp-thinking-translator) | 只为显示翻译可见的思考块，按行流式输出，模型按回退链依次尝试 |
 
